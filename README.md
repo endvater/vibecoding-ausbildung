@@ -65,4 +65,4 @@ Rückmeldungen aus echten Kursen sind willkommen, besonders dazu, welche Einheit
 
 ## Lizenz
 
-Apache License 2.0, siehe [LICENSE](LICENSE).
+[Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [LICENSE](LICENSE). Du darfst den Plan nutzen, weitergeben und anpassen, auch im Unterricht und gewerblich, wenn du die Quelle nennst: „Vibe-Coding-Ausbildung, github.com/endvater/vibecoding-ausbildung, CC BY 4.0“. Fassungen bis zum 4. Dezember 2026 standen unter der Apache License 2.0.
