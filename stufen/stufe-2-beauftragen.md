@@ -40,7 +40,7 @@ Ein kleines eigenes Spiel, zum Beispiel ein Hindernislauf oder ein Sammelspiel, 
 
 - nicht den besseren Prompt vorsagen, sondern fragen: „Woran würdest du merken, dass es fertig ist?“
 - darauf achten, dass Aufträge klein bleiben
-- bei Diensten mit Altersgrenze den Agenten selbst bedienen; das Kind diktiert
+- vorher klären, welchen Agenten das Kind selbst benutzen darf (siehe [Werkzeugwahl](../grundlagen/03-werkzeugwahl.md)); bei Diensten ab 18 den Agenten selbst bedienen, das Kind diktiert
 
 ## Stolpersteine
 
