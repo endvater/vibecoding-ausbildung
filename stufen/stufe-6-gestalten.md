@@ -25,6 +25,10 @@ Das Team gibt seinem Spiel ein einheitliches Aussehen. Es lernt, dass gute Gesta
 | 6.6 | Ansehen | Jede Ansicht im Spieltest prüfen; Stellen sammeln, die falsch aussehen |
 | 6.7 | Vergleich | Alt und neu in denselben Ansichten aufnehmen und nebeneinanderlegen |
 | 6.8 | Vorzeigen | Das Design System und den Vergleich vorstellen |
+| 6.9 | Eine eigene Figur | Eine Figur beschreiben und in Blender bauen lassen, von Hand oder als Skript; Bilder von vier Seiten prüfen; Dreiecke zählen |
+| 6.10 | Die Figur im Spiel | Importieren, hochladen lassen, im Spiel ansehen; der Code behält die alte Figur als Rückfall |
+
+Die Einheiten 6.9 und 6.10 sind eine Zugabe für Teams, die eigene 3D-Figuren wollen. Regeln und Grenzen stehen im [Werkzeugkasten](../grundlagen/04-werkzeugkasten.md).
 
 ## Meilenstein
 
@@ -46,4 +50,5 @@ Das Spiel hat ein schriftliches Design System mit höchstens zwölf Farben. Ein 
 
 - Kinder wählen viele Farben. Die Grenze von zwölf hart halten.
 - Änderungen am Aussehen bestehen jede automatische Prüfung und sehen trotzdem falsch aus. Ansehen ist Pflicht.
+- Eine Figur aus Blender hat zu viele Dreiecke oder mehrere Farben in einem Teil. Roblox erlaubt 20.000 Dreiecke und ein Material pro Teil.
 - Der Stil eines Films oder einer Serie wird samt Namen und Figuren übernommen. Stil ja, Namen und Figuren nein.

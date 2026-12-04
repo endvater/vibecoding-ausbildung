@@ -24,7 +24,7 @@ Ein Kind, das nur Befehle an eine KI tippt, lernt wenig. Ein Kind, das diese fü
 | --- | --- |
 | Eltern, die ein Kind oder eine kleine Gruppe begleiten | [Leitfaden für Eltern](leitfaeden/fuer-eltern.md) |
 | Lehrkräfte mit AG, Wahlpflichtkurs oder Projektwoche | [Leitfaden für Lehrkräfte](leitfaeden/fuer-lehrkraefte.md) |
-| Alle | [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md) und [Werkzeugwahl](grundlagen/03-werkzeugwahl.md), vor der ersten Stunde |
+| Alle | [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md) und [Werkzeugwahl](grundlagen/03-werkzeugwahl.md), vor der ersten Stunde; [Werkzeugkasten](grundlagen/04-werkzeugkasten.md) ab Stufe 3 |
 
 Der Plan richtet sich an Kinder ab etwa 10 Jahren. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt. Als Startpunkt für Kinder von 13 bis 17 empfiehlt der Plan OpenAI Codex mit Erlaubnis der Eltern; unter 13 bedient der Erwachsene den Agenten. Die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), der Vergleich der Werkzeuge in [Werkzeugwahl](grundlagen/03-werkzeugwahl.md).
 
@@ -47,7 +47,7 @@ Die Richtwerte gehen von zwei Einheiten zu je 90 Minuten pro Woche aus. Das sind
 ## Wie der Plan aufgebaut ist
 
 ```
-grundlagen/     Leitbild, Kompetenzen, Sicherheit und Rahmen, Werkzeugwahl
+grundlagen/     Leitbild, Kompetenzen, Sicherheit und Rahmen, Werkzeugwahl, Werkzeugkasten
 stufen/         die sieben Stufen mit Einheiten und Meilenstein
 leitfaeden/     für Eltern und für Lehrkräfte
 material/       Vorlagen und Checklisten zum Kopieren

@@ -24,6 +24,9 @@ Das Kind verlässt sich nicht auf die Aussage des Agenten, sondern prüft selbst
 | 3.6 | Nichts kaputt gemacht | Nach einer Korrektur auch die alten Stories noch einmal prüfen |
 | 3.7 | Vorher und nachher | Zwei Fassungen nebeneinander aufnehmen und vergleichen |
 | 3.8 | Vorzeigen | Drei gefundene Fehler mit Bericht, Ursache und Korrektur vorstellen |
+| 3.9 | Werkzeuge, die mitlesen | `--!strict` und Script Analysis in Studio; einen Formatierer und einen Linter über das eigene Spiel laufen lassen und drei Meldungen entschlüsseln |
+
+Einheit 3.9 ist eine Zugabe und kann nach dem Meilenstein folgen. Welche Werkzeuge es gibt, steht im [Werkzeugkasten](../grundlagen/04-werkzeugkasten.md).
 
 Vorlagen: [Fehlerbericht](../material/vorlage-fehlerbericht.md) und [Abnahme-Checkliste](../material/checkliste-abnahme.md).
 
@@ -46,4 +49,5 @@ Das Kind legt drei Fehlerberichte zu seinem Spiel vor. Jeder enthält die Schrit
 
 - Kinder testen nur den Weg, der funktioniert. Auch falsche Eingaben und Ränder ausprobieren lassen.
 - Der Agent behebt das Symptom, nicht die Ursache. Deshalb erst nach der Ursache fragen.
+- Ein Prüfwerkzeug meldet nichts, und das Kind hält das Spiel für fehlerfrei. Werkzeuge lesen Code, sie spielen nicht.
 - Prüfen fühlt sich wie Bremsen an. Zeigen, wie viel Zeit ein spät gefundener Fehler kostet.
