@@ -26,7 +26,7 @@ Das Kind speichert seine Arbeit mit Git und GitHub so, dass jeder Stand wiederhe
 | 4.7 | Studio und Dateien | Wie das Spiel aus den Dateien im Repo in Roblox Studio kommt und zurück |
 | 4.8 | Vorzeigen | Den Verlauf des eigenen Repos erklären: Was ist wann und warum passiert |
 
-Diese Stufe setzt ein GitHub-Konto voraus. Die Altersgrenze steht in [Sicherheit und Rahmen](../grundlagen/02-sicherheit-und-rahmen.md).
+Diese Stufe setzt ein GitHub-Konto voraus. GitHub erlaubt Konten ab 13 Jahren; Einzelheiten stehen in [Sicherheit und Rahmen](../grundlagen/02-sicherheit-und-rahmen.md).
 
 ## Meilenstein
 

@@ -24,7 +24,7 @@ Ein Kind, das nur Befehle an eine KI tippt, lernt wenig. Ein Kind, das diese fü
 | Lehrkräfte mit AG, Wahlpflichtkurs oder Projektwoche | [Leitfaden für Lehrkräfte](leitfaeden/fuer-lehrkraefte.md) |
 | Alle | [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), vor der ersten Stunde |
 
-Der Plan richtet sich an Kinder ab etwa 10 Jahren. Ab Stufe 4 sind 12 Jahre und mehr sinnvoll, unter anderem wegen der Altersgrenzen der Werkzeuge.
+Der Plan richtet sich an Kinder ab etwa 10 Jahren. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt; die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md).
 
 Erwachsene brauchen keine Programmierkenntnisse. Sie brauchen die Bereitschaft, mitzulernen und Ergebnisse gemeinsam mit dem Kind zu prüfen.
 
