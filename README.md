@@ -1,6 +1,8 @@
-# Ausbildungsplan: Professionelles Vibe Coding für Schulkinder
+# Ausbildungsplan: Professionelles Vibe Coding für Schulkinder und Jugendliche
 
-Dieser Plan zeigt Eltern und Lehrkräften, wie sie Kinder und Jugendliche Schritt für Schritt zu professionellen Vibe Codern ausbilden. Er beginnt mit Roblox, weil Kinder dort ein Spiel bauen können, das ihre Freunde wirklich spielen.
+Dieser Plan zeigt Eltern und Lehrkräften, wie sie Schulkinder und Jugendliche Schritt für Schritt zu professionellen Vibe Codern ausbilden. Er beginnt mit Roblox, weil die Lernenden dort ein Spiel bauen können, das ihre Freunde wirklich spielen.
+
+Codex begleitet die Lernenden beim Entwickeln. Sie wählen eine Spielidee und beschreiben, woran sie erkennen wollen, dass sie funktioniert. Codex hilft beim Formulieren des Auftrags, setzt ihn in kleinen Schritten um und erklärt die Änderung. Die Lernenden testen selbst im Spiel und halten im Lerntagebuch in eigenen Worten fest, was sie beobachtet haben.
 
 **Stand:** Entwurf, Dezember 2026. Der Plan ist aus der praktischen Arbeit mit einer kleinen Gruppe Jugendlicher entstanden. Er ist noch mit keiner Gruppe vollständig durchlaufen worden. Alle Zeitangaben sind Richtwerte.
 
