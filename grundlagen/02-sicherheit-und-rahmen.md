@@ -16,7 +16,7 @@ Stand: 4. Dezember 2026. Die Angaben stammen aus den verlinkten Seiten der Anbie
 | Roblox, Auszahlung von Robux (DevEx) | ab 13 Jahren, dazu 30.000 verdiente Robux und Steuerformulare | [Developer Exchange](https://create.roblox.com/docs/production/monetization/developer-exchange), ohne Datum |
 | Roblox Studio, gemeinsames Bauen (Team Create) | nur nach Altersprüfung; seit 25. Juni 2026 mit Partnern außerhalb der eigenen Altersgruppe nur als „Trusted Friends“ oder mit Erlaubnis der Eltern; unter 13 braucht jede solche Verbindung die Zustimmung der Eltern. Wer allein baut, ist nicht betroffen. | [Ankündigung im Roblox-Entwicklerforum](https://devforum.roblox.com/t/age-requirements-for-team-create-in-studio/4539725), Stand 25. Juni 2026 |
 
-Weitere Werkzeuge (Devin, Cursor, GitHub Copilot, Gemini, Replit, Mistral, Ollama und andere lokale Lösungen) und die Empfehlung für den Start stehen in [Werkzeugwahl](03-werkzeugwahl.md).
+Weitere Werkzeuge (Devin, Cursor, GitHub Copilot, Gemini, Replit, Mistral, GLM, Kimi, Ollama und andere lokale Lösungen) und die Empfehlung für den Start stehen in [Werkzeugwahl](03-werkzeugwahl.md).
 
 ### Was nicht geklärt ist
 
@@ -35,6 +35,7 @@ Für ein Kind von 13 bis 17 Jahren:
 - **GitHub:** eigenes Konto möglich.
 - **ChatGPT und Codex:** eigenes Konto möglich, wenn die Eltern es erlauben und die Bedingungen mit dem Kind gelesen haben.
 - **Claude, Antigravity, Cursor und Ollama:** erst ab 18. Diese Werkzeuge bedient der Erwachsene.
+- **GLM und Kimi:** Altersregeln uneinheitlich, nicht für Minderjährige gedacht. Auch diese bedient der Erwachsene.
 
 Für ein Kind unter 13 Jahren: kein GitHub-Konto und kein Konto bei den genannten KI-Diensten. Roblox ist mit Elternkontrolle möglich. Die Stufen 1 bis 3 lassen sich so vollständig durchlaufen, wenn der Erwachsene den Agenten bedient.
 

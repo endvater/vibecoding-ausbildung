@@ -52,6 +52,26 @@ Devin ist ein Agent, der weitgehend selbstständig in der Cloud arbeitet. Das Ki
 
 Diese Werkzeuge bedient nur der Erwachsene. Das Kind sagt an und liest mit.
 
+## GLM und Kimi
+
+GLM (Z.ai, früher Zhipu) und Kimi (Moonshot AI) sind Modelle aus China. Beide Anbieter verkaufen Abonnements zum Programmieren, deren Modelle in anderen Werkzeugen laufen, zum Beispiel in Claude Code, Codex, OpenCode oder Cline.
+
+| | GLM (Z.ai) | Kimi (Moonshot AI) |
+| --- | --- | --- |
+| Alter | Die Bedingungen nennen kein festes Mindestalter; Minderjährige sollen sie mit den Eltern lesen. Die Datenschutzerklärung sagt, der Dienst richte sich nicht an unter 18-Jährige. | Entwicklerplattform: ab 18 oder dem Mindestalter des Landes, Minderjährige nur mit Zustimmung der Eltern. Laut Datenschutzerklärung nicht für unter 13-Jährige. |
+| Geteilte Konten | im Coding Plan verboten | verboten |
+| Vertragspartner | Gesellschaft in Singapur, Recht von Singapur | Gesellschaft in Singapur für die Entwicklerplattform |
+| Daten | Verarbeitung „in der Regel“ in Singapur; EU und DSGVO werden nicht erwähnt | Speicherort nicht genannt; DSGVO erwähnt, Vertreter in der EU benannt |
+| Training | Eingaben von Privatnutzern dürfen zur Verbesserung der Dienste genutzt werden; ein Widerspruch ist nicht beschrieben | Eingaben werden zum Training genutzt; Widerspruch per E-Mail möglich |
+| Preis | Coding Plan ab 18 US-Dollar im Monat | Kimi Code ab 19 US-Dollar im Monat |
+| Quellen | [Terms](https://docs.z.ai/legal-agreement/terms-of-use), 14. April 2026; [Privacy](https://docs.z.ai/legal-agreement/privacy-policy), 29. September 2025; [Coding Plan](https://docs.z.ai/devpack/usage-policy) | [Terms](https://platform.kimi.ai/docs/agreement/modeluse), 30. Juli 2026; [Privacy](https://platform.kimi.ai/docs/agreement/userprivacy), 25. November 2026; [Kimi Code](https://www.kimi.com/code/docs/en/) |
+
+**Einordnung:** Beide gehören für diesen Plan zu den Werkzeugen, die nur der Erwachsene bedient. Bei GLM ist die Altersregel widersprüchlich, bei Kimi gilt für die Entwicklerplattform 18 Jahre. Dazu kommt, dass Eingaben zum Training verwendet werden können. Persönliche Angaben gehören hier erst recht nicht in einen Prompt.
+
+**Unklar:** Für die internationale Chat-Seite von Kimi war nur eine Fassung der Bedingungen von Januar 2024 abrufbar. Die Fassungen für das chinesische Festland sind strenger; dort dürfen unter 18-Jährige bei GLM keine bezahlten Dienste nutzen.
+
+**Offene Gewichte:** Von beiden gibt es Modelle unter freier Lizenz ([GLM-5](https://hf.co/zai-org/GLM-5), [Kimi-K2.5](https://hf.co/moonshotai/Kimi-K2.5)). Sie haben mehrere hundert Milliarden Parameter und brauchen einen Server mit mehreren Grafikkarten. Für Schule und Familie ist das kein Weg.
+
 ## Lokale Modelle: Ollama und LM Studio
 
 Ein lokales Modell läuft auf dem eigenen Rechner. Die Eingaben verlassen ihn nicht, und es braucht kein Konto bei einem KI-Dienst. Das klingt nach der idealen Lösung für Kinder und Schulen. Es gibt drei Haken.
@@ -118,7 +138,7 @@ Eine Karte mit 24 GB ist für ein Modell, das etwa 23 GB braucht, knapp. Sichere
 
 ## Konten werden nicht geteilt
 
-OpenAI, Anthropic, GitHub und Mistral verbieten in ihren Bedingungen, ein Konto anderen zu überlassen. Ein Kind allein an das Konto eines Erwachsenen zu setzen, ist deshalb kein Ausweg. Bei einem Dienst ab 18 bedient der Erwachsene den Agenten selbst.
+OpenAI, Anthropic, GitHub, Mistral, Z.ai und Moonshot verbieten in ihren Bedingungen, ein Konto anderen zu überlassen. Ein Kind allein an das Konto eines Erwachsenen zu setzen, ist deshalb kein Ausweg. Bei einem Dienst ab 18 bedient der Erwachsene den Agenten selbst.
 
 ## Was das für die Stufen heißt
 
