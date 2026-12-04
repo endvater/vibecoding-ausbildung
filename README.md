@@ -1,12 +1,15 @@
-# Roblox Tower Defense mit Codex – ein Kurs ab 13 Jahren
+# Vibe Coding mit Roblox Studio und Codex – ab 13 Jahren
 
-Spiele eine Gegnerwelle, ändere eine Regel mit Codex und lass jemand anderen beide Varianten ausprobieren. Am Ende zeigst du am laufenden Spiel, welches Problem du entdeckt hast, was du entschieden hast und wie du deine Lösung geprüft hast.
+Was würdest du gern bauen, wenn jemand anderes für dich den ersten Code schreiben könnte? In diesem Kurs erfindest du eine kleine Szene für jemanden, der sie ausprobieren möchte. Du beschreibst Codex deine Idee, schaust dir die Änderung an und prüfst in Roblox Studio, ob dein Gast erlebt, was du gemeint hast. Aus seiner Reaktion entsteht dein nächster Auftrag.
 
-**Hier anfangen:** [Mission 1 – Hat dein Mitspieler Zeit für seinen ersten Turm?](stufen/pilot-tower-defense.md) Die Mission nutzt das bestehende Roblox-Projekt Cyber TD. Für Lehrkräfte enthält sie Vorbereitung, Zeitplan und einen Beobachtungsbogen. Der Pilotentwurf wartet auf die erste Erprobung mit Jugendlichen.
+| Einstieg | Was du selbst entscheidest |
+| --- | --- |
+| [Mission 1 – Was soll jemand in deiner Welt erleben?](stufen/werkstatt-1.md) | Was passiert, wenn jemand deine Szene auslöst? Baue einen ersten Versuch und teste ihn zu zweit. |
+| [Mission 2 – Was passiert beim zweiten Mal?](stufen/werkstatt-2.md) | Welche Regel gilt, wenn jemand deine Szene anders bedient als erwartet? Zeige Codex den Unterschied und prüfe seine Lösung. |
 
-**Danach:** [Mission 2 – Welchen Gegner trifft dein Turm zuerst?](stufen/mission-2-zielauswahl.md) Vergleicht zwei Zielregeln am ersten Schuss eines Chrono Runners.
+[Werkstattvideo – Von der Idee zum überprüfbaren Auftrag](material/videos/vibe-coding/vibe-coding.mp4)
 
-Die sieben Stufen unten bilden den weiterführenden Ausbildungsplan. Für den Pilotdurchlauf genügt Mission 1.
+Du kannst beide Missionen mit einer eigenen Idee auf einer leeren Baseplate durchlaufen. Wenn du gern Tower Defense spielst, stehen zwei gefilmte Praxisbeispiele zur Wahl: [Gegnerwellen](stufen/pilot-tower-defense.md) und [Zielauswahl](stufen/mission-2-zielauswahl.md).
 
 ## Was professionelles Vibe Coding ist
 
@@ -28,7 +31,7 @@ Ein Kind, das nur Befehle an eine KI tippt, lernt wenig. Ein Kind, das diese fü
 | Lehrkräfte mit AG, Wahlpflichtkurs oder Projektwoche | [Leitfaden für Lehrkräfte](leitfaeden/fuer-lehrkraefte.md) |
 | Alle | [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md) und [Werkzeugwahl](grundlagen/03-werkzeugwahl.md), vor der ersten Stunde; [Werkzeugkasten](grundlagen/04-werkzeugkasten.md) ab Stufe 3 |
 
-Der Tower-Defense-Kurs richtet sich an Jugendliche ab 13 Jahren. Die weiterführenden Materialien stammen aus einem breiter angelegten Ausbildungsplan. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt. Als Startpunkt für Kinder von 13 bis 17 empfiehlt der Plan OpenAI Codex mit Erlaubnis der Eltern; unter 13 bedient der Erwachsene den Agenten. Die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), der Vergleich der Werkzeuge in [Werkzeugwahl](grundlagen/03-werkzeugwahl.md).
+Der Kurs richtet sich an Jugendliche ab 13 Jahren. Die weiterführenden Materialien stammen aus einem breiter angelegten Ausbildungsplan. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt. Als Startpunkt für Kinder von 13 bis 17 empfiehlt der Plan OpenAI Codex mit Erlaubnis der Eltern; unter 13 bedient der Erwachsene den Agenten. Die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), der Vergleich der Werkzeuge in [Werkzeugwahl](grundlagen/03-werkzeugwahl.md).
 
 Erwachsene brauchen keine Programmierkenntnisse. Sie brauchen die Bereitschaft, mitzulernen und Ergebnisse gemeinsam mit dem Kind zu prüfen.
 

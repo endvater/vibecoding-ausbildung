@@ -1,4 +1,6 @@
-# Mission 2 – Welchen Gegner trifft dein Turm zuerst?
+# Tower-Defense-Beispiel zu Mission 2 – Welchen Gegner trifft dein Turm zuerst?
+
+Dieses Beispiel gehört zur [offenen Werkstattmission 2](werkstatt-2.md).
 
 Zwei Gegner laufen von links nach rechts auf die Basis zu. Gegner 1 ist weiter vorn, Gegner 2 läuft näher am Chrono Runner vorbei. Dein Team möchte, dass dieser Turm die Straße direkt neben sich bewacht. Wen soll sein erster Schuss treffen?
 

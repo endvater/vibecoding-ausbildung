@@ -1,0 +1,9 @@
+Was würdest du in Roblox bauen, wenn heute jemand deinen Code schreibt? Stell dir vor, du planst mit einer Freundin einen Bühnenauftritt. Sie drückt auf Licht an, macht ihren ersten Tanzschritt, und schon ist die Bühne wieder dunkel.
+
+Du könntest Codex sagen: Mach die Bühne cooler. Vielleicht ändert Codex die Farbe. Aber hilft das deiner Freundin? Was willst du wirklich ändern?
+
+Ich probiere diesen Auftrag: Lass das Feld nach dem Auslösen fünf Sekunden leuchten. Zeig mir die geänderte Zeile. Im Skript steht jetzt bei der Dauer eine Fünf. Die Farbe gefällt uns schon.
+
+Jetzt ist meine Freundin dran. Sie löst das Licht aus und zählt mit. Dann drückt sie ein zweites Mal. Soll das Licht jetzt länger anbleiben? Darüber entscheiden wir. Mit genau dieser Beobachtung gehen wir wieder zu Codex.
+
+Das ist Vibe Coding. Was soll jemand in deiner Welt erleben? Such dir eine Idee aus und sag mir, woran wir beim Ausprobieren erkennen, dass sie funktioniert.

@@ -2,6 +2,12 @@
 
 Der Plan lässt sich als Arbeitsgemeinschaft, als Wahlpflichtkurs oder in Teilen als Projektwoche durchführen. Dieser Leitfaden beschreibt, was sich gegenüber der Arbeit zu Hause ändert.
 
+## Die erste Einladung
+
+Gib allen vor dem ersten Beispiel zwei Minuten für eine eigene Idee: „Was würdest du gern für jemanden in diesem Raum bauen?“ Sammelt die Wünsche im Wortlaut. Wer noch keinen Einfall hat, kann sich an einem Geräusch, einer überraschenden Entdeckung oder einer Spielregel orientieren. Alle wählen frei und dürfen das Thema wechseln. Beim ersten Versuch übernimmt eine Person den Codex-Auftrag und die andere den Spieltest. Danach tauschen sie.
+
+Frage am Ende anonym: „Konntest du heute etwas ausprobieren, das dich selbst interessiert? Was hättest du lieber gebaut?“ Vergleiche die Antworten mit den tatsächlich gewählten Projekten. Ob der Einstieg unterschiedliche Jugendliche erreicht, zeigt sich im Pilotdurchlauf.
+
 ## Vor dem Kurs klären
 
 Diese Punkte entscheiden nicht die Lehrkraft allein. Kläre sie mit Schulleitung, Schulträger und der oder dem Datenschutzbeauftragten:

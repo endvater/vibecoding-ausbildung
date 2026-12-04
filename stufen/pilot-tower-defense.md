@@ -1,4 +1,6 @@
-# Mission 1 – Hat dein Mitspieler Zeit für seinen ersten Turm?
+# Tower-Defense-Beispiel zu Mission 1 – Hat dein Mitspieler Zeit für seinen ersten Turm?
+
+Dieses Beispiel gehört zur [offenen Werkstattmission 1](werkstatt-1.md).
 
 Du gestaltest die erste Gegnerwelle. Deine Partnerin spielt zum ersten Mal. Kann sie erkennen, woher die Gegner kommen, einen Turm wählen und sehen, was er bewirkt? Finde mit ihr heraus, welchen Abstand die Gegner dafür brauchen.
 
