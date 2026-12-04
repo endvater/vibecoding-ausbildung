@@ -1,0 +1,9 @@
+Zwei Gegner laufen von links nach rechts. Die Zahlen zeigen, wer zuerst gestartet ist. Gleich kommt ein Turm dazu. Wen würdest du zuerst treffen?
+
+Links gilt die Regel First. Gegner eins ist auf dem Weg zur Basis weiter vorn. Er bekommt den ersten Treffer. Gegner zwei läuft dabei viel näher am Turm vorbei.
+
+Unser Wunsch für diesen Turm war: Bewache die Straße direkt vor dir. Wir haben Codex beauftragt, einen neuen Chrono Runner mit der Regel Closest starten zu lassen. Die Regel gab es im Spiel schon. Geändert haben wir seine Einstellung beim Platzieren.
+
+Rechts siehst du die Gegenprobe in Roblox Studio. Gleiche Karte, gleiche Gegner, gleicher Turmplatz. Jetzt verliert Gegner zwei zuerst Lebenspunkte. Achte beim Standbild auf die beiden Lebensbalken.
+
+Welche Regel würdest du kurz vor der Basis wählen? Zeig deinem Team eine Stelle, an der beide Regeln denselben Gegner auswählen. Erkläre vor dem ersten Schuss, warum.

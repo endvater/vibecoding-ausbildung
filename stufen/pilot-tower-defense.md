@@ -37,3 +37,5 @@ Im technischen Spieltest am 4. Dezember 2026 erschienen auf Neon Skyway bei norm
 | Welche Fassung wählte das Team und warum? | Entscheidung in eigenen Worten |
 
 **Transfer nach vier Wochen:** Eine andere Welle soll mit derselben Gegnerzahl in dichterer Folge starten. Das Team findet die passende Stelle, ändert sie mit Codex und zeigt am Spiel, dass die erste Welle ihr ursprüngliches Verhalten behält. Bewertet einzeln, ob die neue Regel funktioniert, die Entscheidung verständlich erklärt wird und die Gegenprobe gelingt.
+
+**Weiter mit [Mission 2 – Welchen Gegner trifft dein Turm zuerst?](mission-2-zielauswahl.md)**

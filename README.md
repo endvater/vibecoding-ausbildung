@@ -4,6 +4,8 @@ Spiele eine Gegnerwelle, ändere eine Regel mit Codex und lass jemand anderen be
 
 **Hier anfangen:** [Mission 1 – Hat dein Mitspieler Zeit für seinen ersten Turm?](stufen/pilot-tower-defense.md) Die Mission nutzt das bestehende Roblox-Projekt Cyber TD. Für Lehrkräfte enthält sie Vorbereitung, Zeitplan und einen Beobachtungsbogen. Der Pilotentwurf wartet auf die erste Erprobung mit Jugendlichen.
 
+**Danach:** [Mission 2 – Welchen Gegner trifft dein Turm zuerst?](stufen/mission-2-zielauswahl.md) Vergleicht zwei Zielregeln am ersten Schuss eines Chrono Runners.
+
 Die sieben Stufen unten bilden den weiterführenden Ausbildungsplan. Für den Pilotdurchlauf genügt Mission 1.
 
 ## Was professionelles Vibe Coding ist
