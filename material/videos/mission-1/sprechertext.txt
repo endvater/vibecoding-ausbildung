@@ -1,0 +1,9 @@
+Schau auf den linken Straßenrand. In beiden Fenstern startet dieselbe Roblox-Welle. Was verändert sich? Laufen die Gegner langsamer, oder laufen sie später los?
+
+Hier steht unser erster Turm. Links sind schon zwei Gegner auf der Straße. Rechts ist erst einer unterwegs. Wir wollten einem neuen Spieler etwas mehr Zeit für seinen ersten Turm geben.
+
+Unser Auftrag an Codex war: Verdopple in der ersten Welle den Abstand zwischen zwei Gegnerstarts. Codex hat in WaveData den Wert von null Komma sieben zwei auf eins Komma vier vier Sekunden geändert. Die Anzahl bleibt bei neun. Jeder Gegner läuft genauso schnell wie vorher.
+
+Wir prüfen das in Roblox Studio. Gleiche Karte, gleicher Turm, gleiche Position. Zähle vom ersten bis zum neunten Gegner. Links dauert das knapp sechs Sekunden. Rechts sind es fast zwölf.
+
+Welchen Abstand würdest du für dein Spiel behalten? Such dir einen eigenen Wert aus und lass jemanden spielen, der die Karte noch nicht kennt.

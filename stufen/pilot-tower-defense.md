@@ -2,6 +2,12 @@
 
 Du gestaltest die erste Gegnerwelle. Deine Partnerin spielt zum ersten Mal. Kann sie erkennen, woher die Gegner kommen, einen Turm wählen und sehen, was er bewirkt? Finde mit ihr heraus, welchen Abstand die Gegner dafür brauchen.
 
+## Schulungsvideo
+
+Schau beim Setzen des ersten Turms auf den Straßenrand. Wie viele Gegner sind in jeder Fassung schon unterwegs?
+
+[Video ansehen (59 Sekunden)](../material/videos/mission-1/mission-1.mp4) · [Deutsche Untertitel (WebVTT)](../material/videos/mission-1/mission-1.de.vtt) · [Sprechertext lesen](../material/videos/mission-1/sprechertext.txt)
+
 ## Vorbereitung für die Lehrkraft
 
 Als Pilot sind 45 Minuten pro Zweierteam angesetzt. Eine Person spielt, eine beobachtet. Beide können sich einen Rechner teilen. Prüfe vorab die [Startcheckliste](../material/checkliste-start.md) und den zugelassenen Codex-Zugang. Öffne eine Arbeitskopie des [Spielprojekts am verwendeten Stand](https://github.com/Bommel130/cyber_td/tree/bab321e). Öffne darin die Place-Datei `roblox-studio/CyberpunkTDX_Demo.rbxlx` in Roblox Studio. Starte den Studio-Spieltest mit F5. Wähle im Spiel für beide Durchläufe **Neon Skyway** und **Normal**, dann **Deploy Solo**. Lass die Spielgeschwindigkeit auf **1×**. Drücke **Start Wave 1**, wähle den Chrono Runner aus und platziere ihn neben der Straße. Prüfe, ob ihr die Gegner am Eintrittspunkt gut zählen könnt.
@@ -31,5 +37,3 @@ Im technischen Spieltest am 4. Dezember 2026 erschienen auf Neon Skyway bei norm
 | Welche Fassung wählte das Team und warum? | Entscheidung in eigenen Worten |
 
 **Transfer nach vier Wochen:** Eine andere Welle soll mit derselben Gegnerzahl in dichterer Folge starten. Das Team findet die passende Stelle, ändert sie mit Codex und zeigt am Spiel, dass die erste Welle ihr ursprüngliches Verhalten behält. Bewertet einzeln, ob die neue Regel funktioniert, die Entscheidung verständlich erklärt wird und die Gegenprobe gelingt.
-
-**Video für die Pilotproduktion:** Zeige zuerst beide Wellenstarts im direkten Vergleich. Frage mit der ElevenLabs-Stimme des Kursautors: „Was hat sich verändert: Wie schnell sie laufen oder wann sie loslaufen?“ Lass Zeit für eine Vorhersage und blende danach die geänderte Zahl ein. Schließe mit dem Auftrag für den eigenen Versuch. Für diese Szene bleibt der Weg der Gegner durchgehend sichtbar. Untertitel und Transkript entstehen anhand der tatsächlichen Aufnahme.

@@ -1,0 +1,66 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.100
+Schau auf den linken Straßenrand.
+
+00:00:02.230 --> 00:00:05.250
+In beiden Fenstern startet dieselbe Roblox-Welle.
+
+00:00:05.500 --> 00:00:06.730
+Was verändert sich?
+
+00:00:06.950 --> 00:00:10.380
+Laufen die Gegner langsamer,
+oder laufen sie später los?
+
+00:00:10.730 --> 00:00:12.460
+Hier steht unser erster Turm.
+
+00:00:12.640 --> 00:00:15.020
+Links sind schon zwei Gegner auf der Straße.
+
+00:00:15.200 --> 00:00:17.260
+Rechts ist erst einer unterwegs.
+
+00:00:17.590 --> 00:00:21.410
+Wir wollten einem neuen Spieler etwas mehr Zeit
+für seinen ersten Turm geben.
+
+00:00:21.710 --> 00:00:23.460
+Unser Auftrag an Codex war:
+
+00:00:23.660 --> 00:00:27.560
+Verdopple in der ersten Welle den Abstand
+zwischen zwei Gegnerstarts.
+
+00:00:27.810 --> 00:00:33.850
+Codex hat in WaveData den Wert von 0,72
+auf 1,44 Sekunden geändert.
+
+00:00:34.000 --> 00:00:35.650
+Die Anzahl bleibt bei neun.
+
+00:00:35.850 --> 00:00:38.330
+Jeder Gegner läuft genauso schnell wie vorher.
+
+00:00:38.580 --> 00:00:40.550
+Wir prüfen das in Roblox Studio.
+
+00:00:40.820 --> 00:00:44.100
+Gleiche Karte, gleicher Turm, gleiche Position.
+
+00:00:44.390 --> 00:00:46.840
+Zähle vom ersten bis zum neunten Gegner.
+
+00:00:47.090 --> 00:00:49.190
+Links dauert das knapp sechs Sekunden.
+
+00:00:49.420 --> 00:00:51.220
+Rechts sind es fast zwölf.
+
+00:00:51.540 --> 00:00:53.970
+Welchen Abstand würdest du für dein Spiel behalten?
+
+00:00:54.150 --> 00:00:58.670
+Such dir einen eigenen Wert aus und lass jemanden spielen,
+der die Karte noch nicht kennt.
