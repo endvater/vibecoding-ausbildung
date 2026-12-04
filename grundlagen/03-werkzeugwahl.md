@@ -74,6 +74,38 @@ Agenten, die mit einem lokalen Modell arbeiten können:
 
 Der lokale Weg lohnt sich, wenn ein starker Rechner vorhanden ist, wenn eine Schule keine Cloud-Dienste freigibt oder wenn Kinder unter 13 selbst tippen sollen und ein Erwachsener die Anlage betreibt. Wer mit Codex beginnt, kann später mit `codex --oss` auf ein lokales Modell wechseln, ohne das Werkzeug zu wechseln.
 
+## Ollama auf einem gemieteten Server
+
+Wer keinen starken Rechner hat, kann Ollama auf einem gemieteten Server betreiben. Stand der Preise: 4. Dezember 2026, von den Seiten der Anbieter, meist ohne Mehrwertsteuer.
+
+**Ein gewöhnlicher VPS reicht nicht.** Die VPS-Tarife von Hostinger haben keine Grafikkarte; Hostinger nennt sie selbst „CPU-based compute“. Der größte Tarif (KVM 8, 8 Kerne, 32 GB Arbeitsspeicher) kostet 21,99 Euro im Monat bei 24 Monaten Laufzeit, danach 49,99 Euro. Ollama rät davon ab, Modelle auf der CPU laufen zu lassen. Hostinger hat ein kleines Modell (Llama 3.1 mit 8 Milliarden Parametern) gemessen: 8 Token je Sekunde auf der CPU, 23 mit Grafikkarte. Ein Coding-Modell mit 64.000 Token Kontext ist deutlich größer und entsprechend langsamer. Für einen Agenten ist das zu wenig.
+
+**Mit Grafikkarte geht es, stundenweise gemietet.**
+
+| Anbieter | Grafikkarte | Preis | Abrechnung | Quelle |
+| --- | --- | --- | --- | --- |
+| Hostinger GPU | RTX 4090, 24 GB | ab 0,42 US-Dollar je Stunde | je angefangene Stunde, auch im Leerlauf, solange die Instanz besteht; Standort nicht genannt | [GPU Hosting](https://www.hostinger.com/gpu-hosting) |
+| RunPod | RTX A5000, 24 GB; A40, 48 GB | 0,27 und 0,59 US-Dollar je Stunde | je Sekunde; Standort auf der Preisseite nicht genannt | [Pricing](https://www.runpod.io/pricing) |
+| Verda (früher DataCrunch) | RTX PRO 4500, 32 GB; RTX A6000, 48 GB | 1,00 und 0,94 US-Dollar je Stunde | nicht angegeben | [Pricing](https://verda.com/pricing) |
+| Scaleway | L4, 24 GB | 0,79 Euro je Stunde | je Minute | Preisseite nicht abrufbar; Angabe aus einem Suchtreffer, nicht bestätigt |
+| Hetzner GEX45 | RTX PRO 4000, 24 GB | 214 Euro im Monat, einmalig 209 Euro | Monatsvertrag; Standort Helsinki | [GPU-Server](https://www.hetzner.com/dedicated-rootserver/matrix-gpu/) |
+
+Rechenbeispiel (eigene Rechnung): Zwei Einheiten zu 90 Minuten je Woche sind etwa 13 Stunden im Monat. Bei 0,42 bis 1,00 US-Dollar je Stunde sind das rund 5 bis 13 US-Dollar im Monat, wenn der Server nach jeder Einheit gelöscht wird. Dazu kommen Speicher und die Zeit zum Einrichten. Ein dauerhaft gemieteter Server wie bei Hetzner lohnt sich für einen Kurs nicht.
+
+Eine Karte mit 24 GB ist für ein Modell, das etwa 23 GB braucht, knapp. Sicherer sind 32 oder 48 GB.
+
+**Was dagegen spricht:**
+
+- **Altersregel.** Hostinger verlangt 18 Jahre, Ollama ebenfalls, RunPod die Geschäftsfähigkeit. Den Server mietet und betreibt ein Erwachsener.
+- **Aufwand.** Vor jeder Einheit Server starten, Modell laden, Verbindung herstellen, danach löschen. Das kostet Unterrichtszeit und setzt Erfahrung mit Linux voraus.
+- **Sicherheit.** Die Schnittstelle von Ollama hat keine Anmeldung. Im Auslieferungszustand hört sie nur auf dem eigenen Rechner. Wer sie für das Netz öffnet, öffnet sie für alle. Eine Anleitung von Hostinger bindet Ollama ohne Warnung an alle Netzadressen, und bei der Ollama-Vorlage von Hostinger legt der erste Besucher der Weboberfläche das Konto an. Der Zugang gehört deshalb hinter einen SSH-Tunnel oder ein VPN, und der Port 11434 bleibt in der Firewall zu.
+- **Datenschutz.** Die Eingaben liegen wieder bei einem Dritten. Der Vorteil des lokalen Modells entfällt. Nur Hetzner und Scaleway sitzen in der EU; bei den anderen ist der Standort der Rechner nicht geprüft.
+- **Qualität.** Das Modell bleibt schwächer als die großen Dienste.
+
+**Ollama Cloud** ist die einfachere Variante: Ollama betreibt die Modelle selbst. Es braucht ein Ollama-Konto. Der Einstieg kostet nichts im Monat und wird nach Verbrauch abgerechnet, „Pro“ kostet 20 US-Dollar im Monat ([Preise](https://ollama.com/pricing)). Wegen der Altersregel von Ollama ist das ein Weg für den Erwachsenen.
+
+**Einschätzung:** Für den Kurs ist ein gemieteter Server kein Ersatz für Codex. Er ist günstig, aber aufwendig, und er löst die Altersfrage nicht. Als Experiment für Erwachsene, die offene Modelle kennenlernen wollen, ist er gut geeignet.
+
 ## Roblox
 
 | Thema | Regel | Quelle |
@@ -105,7 +137,9 @@ Der Autorenname nennt den Agenten, mit dem gearbeitet wurde. Hat ein Erwachsener
 
 ## Nicht geprüft
 
-- Preise und Kontingente der Dienste
+- Preise und Kontingente der KI-Dienste; die Serverpreise oben sind Listenpreise eines Tages
+- Standorte der Rechner bei Hostinger GPU, RunPod und Verda
+- ob ein gemieteter Server mit Ollama und einem Agenten für Roblox in der Praxis taugt
 - Verträge für Schulen und Unternehmen
 - die deutschsprachigen Fassungen der Bedingungen
 - die Nutzungsbedingungen von Roblox
