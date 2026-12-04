@@ -7,7 +7,7 @@ Was würdest du gern bauen, wenn jemand anderes für dich den ersten Code schrei
 | [Mission 1 – Was soll jemand in deiner Welt erleben?](stufen/werkstatt-1.md) | Was passiert, wenn jemand deine Szene auslöst? Baue einen ersten Versuch und teste ihn zu zweit. |
 | [Mission 2 – Was passiert beim zweiten Mal?](stufen/werkstatt-2.md) | Welche Regel gilt, wenn jemand deine Szene anders bedient als erwartet? Zeige Codex den Unterschied und prüfe seine Lösung. |
 
-[Werkstattvideo – Von der Idee zum überprüfbaren Auftrag](material/videos/vibe-coding/vibe-coding.mp4)
+[Werkstattvideo mit Jürgens Avatar – Von der Idee zum überprüfbaren Auftrag](material/videos/vibe-coding/vibe-coding-mit-avatar.mp4)
 
 Du kannst beide Missionen mit einer eigenen Idee auf einer leeren Baseplate durchlaufen. Wenn du gern Tower Defense spielst, stehen zwei gefilmte Praxisbeispiele zur Wahl: [Gegnerwellen](stufen/pilot-tower-defense.md) und [Zielauswahl](stufen/mission-2-zielauswahl.md).
 

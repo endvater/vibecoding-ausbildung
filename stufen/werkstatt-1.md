@@ -2,7 +2,7 @@
 
 Denk an jemanden, dem du deine Roblox-Welt zeigen möchtest. Was soll diese Person dort tun können? Vielleicht will sie Licht für einen Bühnenauftritt machen, eine geheime Botschaft entdecken oder in einem Spiel eine Brücke auslösen. Du kannst auch mit einer eigenen Idee kommen.
 
-[Werkstattvideo mit Jürgens Stimme](../material/videos/vibe-coding/vibe-coding.mp4) · [Untertitel](../material/videos/vibe-coding/vibe-coding.de.vtt) · [Sprechertext](../material/videos/vibe-coding/sprechertext.txt)
+[Werkstattvideo mit Jürgens Stimme und Avatar](../material/videos/vibe-coding/vibe-coding-mit-avatar.mp4) · [Untertitel](../material/videos/vibe-coding/vibe-coding.de.vtt) · [Sprechertext](../material/videos/vibe-coding/sprechertext.txt)
 
 ## Bau den ersten Versuch
 
