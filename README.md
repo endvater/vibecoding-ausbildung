@@ -1,10 +1,10 @@
-# Ausbildungsplan: Professionelles Vibe Coding für Schulkinder und Jugendliche
+# Roblox Tower Defense mit Codex – ein Kurs ab 13 Jahren
 
-Dieser Plan zeigt Eltern und Lehrkräften, wie sie Schulkinder und Jugendliche Schritt für Schritt zu professionellen Vibe Codern ausbilden. Er beginnt mit Roblox, weil die Lernenden dort ein Spiel bauen können, das ihre Freunde wirklich spielen.
+Spiele eine Gegnerwelle, ändere eine Regel mit Codex und lass jemand anderen beide Varianten ausprobieren. Am Ende zeigst du am laufenden Spiel, welches Problem du entdeckt hast, was du entschieden hast und wie du deine Lösung geprüft hast.
 
-Codex begleitet die Lernenden beim Entwickeln. Sie wählen eine Spielidee und beschreiben, woran sie erkennen wollen, dass sie funktioniert. Codex hilft beim Formulieren des Auftrags, setzt ihn in kleinen Schritten um und erklärt die Änderung. Die Lernenden testen selbst im Spiel und halten im Lerntagebuch in eigenen Worten fest, was sie beobachtet haben.
+**Hier anfangen:** [Mission 1 – Hat dein Mitspieler Zeit für seinen ersten Turm?](stufen/pilot-tower-defense.md) Die Mission nutzt das bestehende Roblox-Projekt Cyber TD. Für Lehrkräfte enthält sie Vorbereitung, Zeitplan und einen Beobachtungsbogen. Der Pilotentwurf wartet auf die erste Erprobung mit Jugendlichen.
 
-**Stand:** Entwurf, Dezember 2026. Der Plan ist aus der praktischen Arbeit mit einer kleinen Gruppe Jugendlicher entstanden. Er ist noch mit keiner Gruppe vollständig durchlaufen worden. Alle Zeitangaben sind Richtwerte.
+Die sieben Stufen unten bilden den weiterführenden Ausbildungsplan. Für den Pilotdurchlauf genügt Mission 1.
 
 ## Was professionelles Vibe Coding ist
 
@@ -26,7 +26,7 @@ Ein Kind, das nur Befehle an eine KI tippt, lernt wenig. Ein Kind, das diese fü
 | Lehrkräfte mit AG, Wahlpflichtkurs oder Projektwoche | [Leitfaden für Lehrkräfte](leitfaeden/fuer-lehrkraefte.md) |
 | Alle | [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md) und [Werkzeugwahl](grundlagen/03-werkzeugwahl.md), vor der ersten Stunde; [Werkzeugkasten](grundlagen/04-werkzeugkasten.md) ab Stufe 3 |
 
-Der Plan richtet sich an Kinder ab etwa 10 Jahren. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt. Als Startpunkt für Kinder von 13 bis 17 empfiehlt der Plan OpenAI Codex mit Erlaubnis der Eltern; unter 13 bedient der Erwachsene den Agenten. Die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), der Vergleich der Werkzeuge in [Werkzeugwahl](grundlagen/03-werkzeugwahl.md).
+Der Tower-Defense-Kurs richtet sich an Jugendliche ab 13 Jahren. Die weiterführenden Materialien stammen aus einem breiter angelegten Ausbildungsplan. Ab Stufe 4 braucht jedes Kind ein GitHub-Konto, und das gibt es erst ab 13 Jahren. Einige KI-Agenten sind erst ab 18 erlaubt. Als Startpunkt für Kinder von 13 bis 17 empfiehlt der Plan OpenAI Codex mit Erlaubnis der Eltern; unter 13 bedient der Erwachsene den Agenten. Die geprüften Altersgrenzen stehen in [Sicherheit und Rahmen](grundlagen/02-sicherheit-und-rahmen.md), der Vergleich der Werkzeuge in [Werkzeugwahl](grundlagen/03-werkzeugwahl.md).
 
 Erwachsene brauchen keine Programmierkenntnisse. Sie brauchen die Bereitschaft, mitzulernen und Ergebnisse gemeinsam mit dem Kind zu prüfen.
 
