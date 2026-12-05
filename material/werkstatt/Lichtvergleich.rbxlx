@@ -1,0 +1,111 @@
+<roblox version="4"><Item class="ServerScriptService" referent="RBXServerScriptService"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBXOriginalScript"><Properties><string name="Name">OriginalScript</string><ProtectedString name="Source">-- In Roblox Studio als Script in ServerScriptService einsetzen.
+local dauer = 5
+local feld = Instance.new("Part")
+feld.Name = "Original"
+feld.Anchored = true
+feld.Size = Vector3.new(10, 1, 10)
+feld.Position = Vector3.new(-7, 3, -10)
+feld.Color = Color3.fromRGB(52, 70, 95)
+feld.Parent = workspace
+
+local prompt = Instance.new("ProximityPrompt")
+prompt.ActionText = "Licht an"
+prompt.ObjectText = "Deine Szene"
+prompt.HoldDuration = 0
+prompt.Parent = feld
+
+local aktiv = false
+local function ausloesen()
+    if aktiv then return end
+    aktiv = true
+    feld.Material = Enum.Material.Neon
+    feld.Color = Color3.fromRGB(103, 255, 202)
+    task.wait(dauer)
+    feld.Material = Enum.Material.Plastic
+    feld.Color = Color3.fromRGB(52, 70, 95)
+    aktiv = false
+end
+prompt.Triggered:Connect(ausloesen)
+local test = Instance.new("BindableEvent")
+test.Name = "Testimpuls"
+test.Event:Connect(ausloesen)
+test.Parent = feld
+</ProtectedString></Properties></Item><Item class="Script" referent="RBXVarianteScript"><Properties><string name="Name">VarianteScript</string><ProtectedString name="Source">-- In Roblox Studio als Script in ServerScriptService einsetzen.
+local dauer = 5
+local feld = Instance.new("Part")
+feld.Name = "Variante"
+feld.Anchored = true
+feld.Size = Vector3.new(10, 1, 10)
+feld.Position = Vector3.new(7, 3, -10)
+feld.Color = Color3.fromRGB(52, 70, 95)
+feld.Parent = workspace
+
+local prompt = Instance.new("ProximityPrompt")
+prompt.ActionText = "Licht an"
+prompt.ObjectText = "Deine Szene"
+prompt.HoldDuration = 0
+prompt.Parent = feld
+
+local letzterImpuls = 0
+local function ausloesen()
+    letzterImpuls += 1
+    local meinImpuls = letzterImpuls
+    feld.Material = Enum.Material.Neon
+    feld.Color = Color3.fromRGB(103, 255, 202)
+    task.wait(dauer)
+    if meinImpuls ~= letzterImpuls then return end
+    feld.Material = Enum.Material.Plastic
+    feld.Color = Color3.fromRGB(52, 70, 95)
+end
+prompt.Triggered:Connect(ausloesen)
+local test = Instance.new("BindableEvent")
+test.Name = "Testimpuls"
+test.Event:Connect(ausloesen)
+test.Parent = feld
+</ProtectedString></Properties></Item><Item class="Script" referent="RBXVergleichstest"><Properties><string name="Name">Vergleichstest</string><ProtectedString name="Source">
+local r=game:GetService("ReplicatedStorage")
+local a=workspace:WaitForChild("Original")
+local b=workspace:WaitForChild("Variante")
+local pa=a:WaitForChild("Testimpuls")
+local pb=b:WaitForChild("Testimpuls")
+local function impulse() pa:Fire();pb:Fire() end
+local function check(label,x,y)
+ local left=a.Material==Enum.Material.Neon
+ local right=b.Material==Enum.Material.Neon
+ print("WERKLICHT",label,left,right)
+ assert(left==x and right==y,label)
+end
+repeat task.wait(.1) until #game.Players:GetPlayers()&gt;0
+task.wait(6)
+local function start(title)
+ r:SetAttribute("Versuch",title)
+ r:SetAttribute("Null",workspace:GetServerTimeNow())
+ impulse()
+end
+start("Zwei Impulse")
+task.wait(.2);check("D0",true,true)
+task.wait(2.8);impulse()
+task.wait(3);check("D6",false,true)
+task.wait(2.3);check("D8",false,false)
+task.wait(1.7)
+start("Ein Impuls")
+task.wait(1);check("E1",true,true)
+task.wait(4.4);check("E5",false,false)
+r:SetAttribute("Ende",true)
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBXStarterPlayer"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBXStarterPlayerScripts"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBXKamera"><Properties><string name="Name">Kamera</string><ProtectedString name="Source">
+local rs=game:GetService("RunService")
+local rep=game:GetService("ReplicatedStorage")
+local gui=Instance.new("ScreenGui");gui.IgnoreGuiInset=true;gui.ResetOnSpawn=false;gui.Parent=game.Players.LocalPlayer:WaitForChild("PlayerGui")
+local function label(pos,size)
+ local l=Instance.new("TextLabel");l.AnchorPoint=Vector2.new(.5,.5);l.Position=pos;l.Size=size;l.BackgroundColor3=Color3.fromRGB(25,41,52);l.TextColor3=Color3.fromRGB(249,249,242);l.Font=Enum.Font.GothamBold;l.TextScaled=true;l.Parent=gui;return l
+end
+local heading=label(UDim2.fromScale(.5,.18),UDim2.fromScale(.44,.07))
+local l=label(UDim2.fromScale(.31,.72),UDim2.fromScale(.20,.06));l.Text="Vorher"
+local r=label(UDim2.fromScale(.69,.72),UDim2.fromScale(.20,.06));r.Text="Mit Codex"
+game:GetService("StarterGui"):SetCoreGuiEnabled(Enum.CoreGuiType.All,false)
+rs:BindToRenderStep("Werkstattkamera",Enum.RenderPriority.Last.Value,function()
+ local cam=workspace.CurrentCamera;cam.CameraType=Enum.CameraType.Scriptable;cam.FieldOfView=48;cam.CFrame=CFrame.lookAt(Vector3.new(0,25,11),Vector3.new(0,3,-10))
+ local zero=rep:GetAttribute("Null");local t=zero and math.max(0,workspace:GetServerTimeNow()-zero) or 0
+ heading.Text=zero and string.format("%s   ·   %.1f s",rep:GetAttribute("Versuch"),math.min(t,rep:GetAttribute("Ende") and 5.4 or 9.9)):gsub("%.",",") or "Bereit"
+end)
+</ProtectedString></Properties></Item></Item></Item><Item class="Workspace" referent="RBXWorkspace"><Properties><string name="Name">Workspace</string></Properties></Item></roblox>

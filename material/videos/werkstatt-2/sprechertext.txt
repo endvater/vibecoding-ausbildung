@@ -1,0 +1,9 @@
+Was passiert, wenn ich das Bühnenlicht zweimal drücke? In Roblox Studio siehst du zwei Fassungen. Links läuft das alte Skript, rechts unsere Änderung.
+
+Mein Auftrag an Codex: Jeder Druck soll mir fünf Sekunden Licht geben. Drücke ich nach drei Sekunden noch einmal, darf der erste Timer das Licht nicht ausschalten.
+
+Codex gibt jedem Druck eine Nummer. Nach der Wartezeit prüft das Skript: Ist das noch der jüngste Druck? Nur dann geht das Licht aus.
+
+Jetzt der Spieltest. Beide Lichter gehen an. Drei Sekunden später kommt der zweite Impuls. Bei Sekunde sechs ist links schon dunkel. Rechts leuchtet das Feld weiter. Nach acht Sekunden ist auch rechts das Licht aus.
+
+Zur Gegenprobe drücken wir nur einmal. Beide Felder leuchten fünf Sekunden. Welche Regel möchtest du für deine eigene Szene?

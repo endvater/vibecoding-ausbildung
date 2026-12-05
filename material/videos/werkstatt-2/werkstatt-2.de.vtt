@@ -1,0 +1,69 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.685
+Was passiert,
+
+00:00:00.708 --> 00:00:02.705
+wenn ich das Bühnenlicht zweimal drücke?
+
+00:00:03.088 --> 00:00:05.596
+In Roblox Studio siehst du zwei Fassungen.
+
+00:00:05.921 --> 00:00:07.848
+Links läuft das alte Skript,
+
+00:00:08.022 --> 00:00:09.485
+rechts unsere Änderung.
+
+00:00:09.996 --> 00:00:11.447
+Mein Auftrag an Codex:
+
+00:00:11.656 --> 00:00:14.141
+Jeder Druck soll mir fünf Sekunden Licht geben.
+
+00:00:14.350 --> 00:00:16.544
+Drücke ich nach drei Sekunden noch einmal,
+
+00:00:16.753 --> 00:00:19.296
+darf der erste Timer das Licht nicht
+ausschalten.
+
+00:00:19.505 --> 00:00:21.536
+Codex gibt jedem Druck eine Nummer.
+
+00:00:21.780 --> 00:00:23.731
+Nach der Wartezeit prüft das Skript:
+
+00:00:23.847 --> 00:00:25.310
+Ist das noch der jüngste Druck?
+
+00:00:25.519 --> 00:00:26.935
+Nur dann geht das Licht aus.
+
+00:00:27.016 --> 00:00:28.305
+Jetzt der Spieltest.
+
+00:00:28.514 --> 00:00:29.803
+Beide Lichter gehen an.
+
+00:00:29.977 --> 00:00:32.647
+Drei Sekunden später kommt der zweite Impuls.
+
+00:00:32.972 --> 00:00:35.050
+Bei Sekunde sechs ist links schon dunkel.
+
+00:00:35.329 --> 00:00:37.338
+Rechts leuchtet das Feld weiter.
+
+00:00:37.547 --> 00:00:40.507
+Nach acht Sekunden ist auch rechts das Licht
+aus.
+
+00:00:40.681 --> 00:00:42.504
+Zur Gegenprobe drücken wir nur einmal.
+
+00:00:42.632 --> 00:00:44.722
+Beide Felder leuchten fünf Sekunden.
+
+00:00:45.105 --> 00:00:47.555
+Welche Regel möchtest du für deine eigene Szene?

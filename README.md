@@ -9,6 +9,8 @@ Was würdest du gern bauen, wenn jemand anderes für dich den ersten Code schrei
 
 [Werkstattvideo mit Jürgens Avatar – Von der Idee zum überprüfbaren Auftrag](material/videos/vibe-coding/vibe-coding-mit-avatar.mp4)
 
+[Video zu Mission 2 – Wie ändert ein zweiter Tastendruck das Bühnenlicht?](material/videos/werkstatt-2/werkstatt-2.mp4)
+
 Du kannst beide Missionen mit einer eigenen Idee auf einer leeren Baseplate durchlaufen. Wenn du gern Tower Defense spielst, stehen zwei gefilmte Praxisbeispiele zur Wahl: [Gegnerwellen](stufen/pilot-tower-defense.md) und [Zielauswahl](stufen/mission-2-zielauswahl.md).
 
 ## Was professionelles Vibe Coding ist
